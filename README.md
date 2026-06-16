@@ -8,5 +8,5 @@
 [prns](https://pronouns.cc/@veskarr)
 </div>
   <p align="center">
-  c+h enc
+rus / eng / kz
   
